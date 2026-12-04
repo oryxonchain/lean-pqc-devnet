@@ -1,0 +1,17 @@
+{
+  "name": "lean-pqc-devnet",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test:lamport": "npx tsx src/test-lamport.ts",
+    "test:wots": "npx tsx src/test-winternitz.ts"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.0",
+    "js-sha3": "^0.9.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "tsx": "^4.0.0"
+  }
+}
